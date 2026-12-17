@@ -3,9 +3,9 @@ lang: en
 key: carnaval
 title: "Carnival 2027 in Barcelona and Sitges: dates, parades and traditions"
 summary: "Dijous Gras, the arrival of King Carnestoltes, the Taronjada, neighbourhood parades, the burial of the sardine and Sitges' wild nights: your guide to Carnival, 4–10 February 2027."
-seoTitle: "Carnival 2027 in Barcelona and Sitges: dates, parades, tips"
-seoDescription: "Barcelona Carnival 2027, 4–10 February: Dijous Gras, King Carnestoltes, the Taronjada, parades, the burial of the sardine, and Sitges Carnival 40 minutes away by train."
-date: 2026-10-07
+seoTitle: "Barcelona & Sitges Carnival 2027: dates (4-10 Feb), parades"
+seoDescription: "Barcelona Carnival 2027 day by day: Dijous Gras on 4 Feb, parades on 6-7 Feb, burial of the sardine on 10 Feb. Sitges: big parades on 7 and 9 Feb, times and trains."
+date: 2026-12-17
 author: The editors
 emoji: 🎭
 tags: ["Events", "Festivals", "Nightlife"]
@@ -23,6 +23,17 @@ In February, Barcelona dresses up. For a week, a grotesque king takes power, nei
 | **The end** | Ash Wednesday (10 February): burial of the sardine |
 | **The biggest** | Sitges, with its Sunday and Tuesday night parades |
 | **Price** | Free |
+
+## Day-by-day programme
+
+| Day | What's on |
+|---|---|
+| **Thursday 4 February** | Dijous Gras: coca de llardons and omelette; King Carnestoltes arrives and the Taronjada in the afternoon |
+| **Friday 5** | Costume parties in schools, community centres and bars |
+| **Saturday 6 & Sunday 7** | Neighbourhood parades in Barcelona; Sunday night, Rua de la Disbauxa in Sitges |
+| **Monday 8** | Local holiday in Vilanova i la Geltrú |
+| **Tuesday 9** | Shrove Tuesday: Rua de l'Extermini in Sitges, the big night |
+| **Wednesday 10** | Ash Wednesday: burial of the sardine, end of Carnival |
 
 ## Dijous Gras, an opening you eat
 
@@ -51,6 +62,12 @@ On **Ash Wednesday** (10 February), Carnival dies… in style. A mock funeral pr
 
 **Getting there**: **R2 Sud** train from Passeig de Gràcia or Sants. On parade nights, trains are packed: leave early and check return times (extra trains usually run on those nights).
 
+**Times**: the official 2027 programme hasn't been published yet. As a guide, in 2026 the Rua de la Disbauxa set off at **7:30 pm** and the Rua de l'Extermini at **9 pm**, with a children's parade at midday. Final programme on Sitges' tourism site, [sitgesanytime.com](https://www.sitgesanytime.com/).
+
+### Another great carnival nearby: Vilanova i la Geltrú
+
+One stop past Sitges on the same R2 Sud line, **Vilanova i la Geltrú** holds a very different carnival, famous for **Les Comparses**: on Carnival Sunday, thousands of couples dance through the streets and pelt each other with **sweets** in a giant battle. For 2027 the town has set its local holiday on **Monday 8 February**, so the Comparses should fall on **Sunday 7** (awaiting official confirmation).
+
 ## Practical tips
 
 - **Costume is compulsory** — almost. A single accessory is enough to blend in.
@@ -58,6 +75,23 @@ On **Ash Wednesday** (10 February), Carnival dies… in style. A mock funeral pr
 - **For Sitges**, book accommodation very early if you want to stay over: the town is full months ahead.
 - **Watch out for pickpockets** in the Sitges crowds, as at any big gathering.
 - **Carnival isn't a public holiday**: shops, museums and restaurants stay open.
+
+## Frequently asked questions
+
+**When is Carnival 2027 in Barcelona?**
+From **Thursday 4 to Wednesday 10 February 2027**. Shrove Tuesday is 9 February, and Easter follows seven weeks later (28 March).
+
+**When is Dijous Gras 2027?**
+**Thursday 4 February 2027**: the day of coca de llardons, egg sausage and omelette, and of King Carnestoltes' arrival.
+
+**When is Sitges Carnival 2027?**
+Also 4-10 February. The two big night parades are on **Sunday 7** (Disbauxa) and **Tuesday 9** (Extermini).
+
+**Is Carnival a public holiday in Barcelona?**
+No. Everything in Barcelona stays open as usual. Only a few towns set a local holiday, such as Vilanova i la Geltrú on Monday 8 February 2027.
+
+**Where does King Carnestoltes arrive in 2027?**
+The host district changes every year and the city announces it in January. We'll update this guide as soon as the programme is out.
 
 ## What else is on around Carnival?
 

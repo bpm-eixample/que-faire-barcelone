@@ -3,9 +3,9 @@ lang: fr
 key: carnaval
 title: "Carnaval 2027 à Barcelone et Sitges : dates, défilés et traditions"
 summary: "Dijous Gras, arrivée du roi Carnestoltes, Taronjada, défilés de quartier, enterrement de la sardine et les folles nuits de Sitges : le guide du Carnaval du 4 au 10 février 2027."
-seoTitle: "Carnaval 2027 à Barcelone et Sitges : dates, défilés, conseils"
-seoDescription: "Carnaval de Barcelone 2027, du 4 au 10 février : Dijous Gras, roi Carnestoltes, Taronjada, défilés, enterrement de la sardine, et le carnaval de Sitges à 40 min en train."
-date: 2026-10-07
+seoTitle: "Carnaval Sitges et Barcelone 2027 : dates (4-10 fév.), défilés"
+seoDescription: "Carnaval 2027 jour par jour : Dijous Gras le 4 février, défilés les 6 et 7, enterrement de la sardine le 10. Sitges : défilés les 7 et 9 février, horaires et train."
+date: 2026-12-17
 author: La rédaction
 emoji: 🎭
 tags: ["Événements", "Fêtes", "Sortir"]
@@ -23,6 +23,17 @@ En février, Barcelone se déguise. Pendant une semaine, un roi grotesque prend 
 | **La fin** | Mercredi des Cendres (10 février) : enterrement de la sardine |
 | **Le plus grand** | Sitges, avec ses défilés du dimanche et du mardi soir |
 | **Prix** | Gratuit |
+
+## Programme jour par jour
+
+| Jour | Au programme |
+|---|---|
+| **Jeudi 4 février** | Dijous Gras : coca de llardons et omelette ; arrivée du roi Carnestoltes et Taronjada l'après-midi |
+| **Vendredi 5** | Fêtes et bals costumés dans les écoles, centres civiques et bars |
+| **Samedi 6 et dimanche 7** | Défilés de quartier à Barcelone ; dimanche soir, Rua de la Disbauxa à Sitges |
+| **Lundi 8** | Jour férié local à Vilanova i la Geltrú |
+| **Mardi 9** | Mardi gras : Rua de l'Extermini à Sitges, la grande nuit |
+| **Mercredi 10** | Mercredi des Cendres : enterrement de la sardine et fin du carnaval |
 
 ## Le Dijous Gras, l'ouverture qui se mange
 
@@ -51,6 +62,12 @@ Le **mercredi des Cendres** (10 février), le carnaval meurt… en grande pompe.
 
 **Y aller** : train **R2 Sud** depuis les gares de Passeig de Gràcia ou de Sants. Les soirs de défilé, les trains sont bondés : partez tôt, et vérifiez les horaires de retour (des trains supplémentaires circulent en général ces nuits-là).
 
+**Horaires** : le programme officiel 2027 n'est pas encore publié. À titre indicatif, en 2026, la Rua de la Disbauxa est partie à **19 h 30** et la Rua de l'Extermini à **21 h**, avec un défilé pour enfants à midi. Programme définitif sur le site de l'office de tourisme de Sitges, [sitgesanytime.com](https://www.sitgesanytime.com/).
+
+### Un autre grand carnaval tout près : Vilanova i la Geltrú
+
+Juste après Sitges sur la même ligne R2 Sud, **Vilanova i la Geltrú** fête un carnaval très différent, célèbre pour **Les Comparses** : le dimanche de carnaval, des milliers de couples dansent dans les rues et se lancent des **bonbons** dans une bataille géante. En 2027, la ville a fixé son jour férié local au **lundi 8 février** : les Comparses devraient donc avoir lieu le **dimanche 7** (en attente de confirmation officielle).
+
 ## Nos conseils pratiques
 
 - **Le déguisement est obligatoire** — ou presque. Même un simple accessoire suffit pour se fondre dans la fête.
@@ -58,6 +75,23 @@ Le **mercredi des Cendres** (10 février), le carnaval meurt… en grande pompe.
 - **Pour Sitges**, réservez votre logement très tôt si vous voulez dormir sur place : la ville est complète des mois à l'avance.
 - **Attention aux pickpockets** dans la foule de Sitges, comme à chaque grand rassemblement.
 - **Le Carnaval n'est pas férié** : commerces, musées et restaurants restent ouverts.
+
+## Questions fréquentes
+
+**Quand a lieu le Carnaval 2027 à Barcelone ?**
+Du **jeudi 4 au mercredi 10 février 2027**. Le mardi gras tombe le 9 février, et Pâques arrive sept semaines plus tard (le 28 mars).
+
+**Quand a lieu le carnaval de Sitges 2027 ?**
+Aussi du 4 au 10 février. Les deux grands défilés de nuit ont lieu le **dimanche 7** (Disbauxa) et le **mardi 9** (Extermini).
+
+**Quand est le Dijous Gras 2027 ?**
+Le **jeudi 4 février 2027** : jour de la coca de llardons, de la botifarra d'ou et de l'omelette, et de l'arrivée du roi Carnestoltes.
+
+**Le carnaval est-il férié à Barcelone ?**
+Non. À Barcelone, tout est ouvert normalement. Seules quelques villes fixent un jour férié local, comme Vilanova i la Geltrú le lundi 8 février 2027.
+
+**Où arrive le roi Carnestoltes en 2027 ?**
+Le quartier change chaque année et la mairie l'annonce en janvier. Nous mettrons ce guide à jour dès la publication du programme.
 
 ## Et autour du carnaval ?
 
