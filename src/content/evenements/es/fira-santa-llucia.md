@@ -2,7 +2,7 @@
 lang: es
 title: Fira de Santa Llúcia
 summary: El mercado navideño histórico de Barcelona, frente a la catedral, con más de 200 años.
-date: 2026-11-26
+date: 2026-11-27
 endDate: 2026-12-23
 location: Pla de la Seu, frente a la catedral
 category: Mercado

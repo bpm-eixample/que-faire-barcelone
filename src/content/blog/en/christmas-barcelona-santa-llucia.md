@@ -5,7 +5,7 @@ title: "Christmas 2026 in Barcelona: Santa Llúcia fair, lights and traditions"
 summary: "Christmas markets, street lights, the caganer and the tió, festive food and key dates: how to spend Christmas 2026 in Barcelona, this year's European Capital of Christmas."
 seoTitle: "Christmas 2026 in Barcelona: markets, Santa Llúcia fair, lights"
 seoDescription: "What to do in Barcelona at Christmas 2026: the Santa Llúcia fair, Sagrada Família market, Christmas lights, caganer, tió, public holidays and the Three Kings parade."
-date: 2026-10-06
+date: 2026-11-05
 author: The editors
 emoji: 🎄
 tags: ["Events", "Festivals", "Tradition"]
@@ -18,14 +18,15 @@ No snow and rarely colder than 10 °C, but a whole city lit up: Christmas in Bar
 | | |
 |---|---|
 | **Christmas lights** | Late November to 6 January, around 130 km of streets |
-| **Santa Llúcia fair** | In front of the cathedral, late November to 23 December, free entry |
+| **Santa Llúcia fair** | In front of the cathedral, 27 November to 23 December 2026, 10:00-21:00, free entry |
+| **Port Christmas fair** | Moll de la Fusta, 27 November 2026 to 6 January 2027, 11 am to 11 pm |
 | **Public holidays** | Friday 25 and Saturday 26 December 2026 (Christmas and Sant Esteve) |
 | **The kids' big night** | Tuesday 5 January 2027: the Three Kings parade |
 | **Budget** | Almost everything is free: markets, lights, nativity scenes |
 
 ## The Fira de Santa Llúcia, the historic Christmas market
 
-It's the oldest Christmas market in Catalonia, running since **1786**. Every year, hundreds of stalls line **Avinguda de la Catedral**, at the foot of the Gothic cathedral, from late November until **23 December**. Entry is free.
+It's the oldest Christmas market in Catalonia, running since **1786**. Every year, hundreds of stalls line **Avinguda de la Catedral**, at the foot of the Gothic cathedral, from **27 November** until **23 December**. Entry is free.
 
 Don't come for mulled wine: the Fira is first and foremost where Catalan families buy everything for their **nativity scene** (*pessebre*). Figurines, moss, cork, little houses, Christmas trees, wreaths… and the two items that made the fair famous:
 
@@ -36,13 +37,13 @@ Don't come for mulled wine: the Fira is first and foremost where Catalan familie
 
 ## Other Christmas markets
 
-- **The Fira de Nadal de la Sagrada Família** — on the basilica square since 1962, smaller and more family-oriented, with the Nativity façade as a backdrop. It usually runs from late November to just before Christmas.
+- **The Fira de Nadal de la Sagrada Família** — on the basilica square since 1962, smaller and more family-oriented, with the Nativity façade as a backdrop. In 2026 it runs from **21 November to 23 December**, 10:00-21:00 (22:00 on Saturdays).
 - **The Fira de Reis on Gran Via** — the toy and gift market for the Three Kings, a tradition dating back to 1877. It opens in mid-December and stays until **6 January**.
-- **Port Vell** — in recent years, a Christmas funfair with rides and shows has set up on Moll de la Fusta. Check the 2026 programme on our [Events](/en/evenements/) page.
+- **The Port Christmas fair** — the Christmas funfair returns to Moll de la Fusta (Port Vell) from **27 November 2026 to 6 January 2027**, 11 am to 11 pm, with 40 days of shows. Programme on the [official site](https://www.nadalalportvell.com/).
 
 ## The Christmas lights
 
-For its year as European Capital of Christmas, Barcelona lights up around **130 km of streets**, from late November to **6 January**. The must-sees: **Passeig de Gràcia**, **Rambla de Catalunya**, **Portal de l'Àngel** and the lanes of the Born. New for 2026: an **illuminated poem** along Passeig de Maragall and the return of **thirteen giant illuminated biscuits** outside the neighbourhood markets.
+For its year as European Capital of Christmas, Barcelona lights up around **130 km of streets**, from late November to **6 January**. The must-sees: **Passeig de Gràcia**, **Rambla de Catalunya**, **Portal de l'Àngel** and the lanes of the Born. New for 2026: **designer lights** on Rambla Prim and Passeig de Maragall, **Paral·lel** lit along its full length for the first time, and the return of Ramon Bigas's **giant galets** (the shell-shaped Christmas pasta) at thirteen city markets and on Plaça de Sant Miquel.
 
 **Our route**: set off on foot around 6 pm from Plaça de Catalunya, walk up Passeig de Gràcia to the Diagonal, then come back down Rambla de Catalunya. An hour's stroll, free, with the whole city celebrating.
 

@@ -5,7 +5,7 @@ title: "Navidad 2026 en Barcelona: Fira de Santa Llúcia, luces y tradiciones"
 summary: "Mercados de Navidad, iluminación, caganer y tió, comidas de fiesta y fechas clave: la guía para vivir la Navidad 2026 en Barcelona, Capital Europea de la Navidad."
 seoTitle: "Navidad 2026 en Barcelona: mercados, Santa Llúcia y luces"
 seoDescription: "¿Qué hacer en Barcelona en Navidad 2026? Fira de Santa Llúcia, feria de la Sagrada Família, luces, caganer, tió, festivos y Reyes: nuestra guía completa."
-date: 2026-10-06
+date: 2026-11-05
 author: La redacción
 emoji: 🎄
 tags: ["Eventos", "Fiestas", "Tradición"]
@@ -18,14 +18,15 @@ Sin nieve y casi nunca por debajo de 10 °C, pero con toda la ciudad iluminada: 
 | | |
 |---|---|
 | **Iluminación** | De finales de noviembre al 6 de enero, unos 130 km de calles |
-| **Fira de Santa Llúcia** | Frente a la catedral, de finales de noviembre al 23 de diciembre, entrada libre |
+| **Fira de Santa Llúcia** | Frente a la catedral, del 27 de noviembre al 23 de diciembre de 2026, de 10 a 21 h, entrada libre |
+| **Fira de Nadal del Port** | Moll de la Fusta, del 27 de noviembre de 2026 al 6 de enero de 2027, de 11 h a 23 h |
 | **Festivos** | Viernes 25 y sábado 26 de diciembre de 2026 (Navidad y Sant Esteve) |
 | **La gran noche de los niños** | Martes 5 de enero de 2027: la Cabalgata de Reyes |
 | **Presupuesto** | Casi todo es gratis: mercados, luces, belenes |
 
 ## La Fira de Santa Llúcia, el mercado de Navidad histórico
 
-Es el mercado navideño más antiguo de Cataluña: existe desde **1786**. Cada año, cientos de puestos se alinean en la **Avinguda de la Catedral**, a los pies de la catedral gótica, desde finales de noviembre hasta el **23 de diciembre**. La entrada es libre.
+Es el mercado navideño más antiguo de Cataluña: existe desde **1786**. Cada año, cientos de puestos se alinean en la **Avinguda de la Catedral**, a los pies de la catedral gótica, desde el **27 de noviembre** hasta el **23 de diciembre**. La entrada es libre.
 
 No se viene por el vino caliente: la Fira es, ante todo, el mercado donde las familias catalanas compran todo para su **belén** (*pessebre*). Figuritas, musgo, corcho, casitas, abetos, coronas… y los dos objetos que hacen famosa la feria:
 
@@ -36,13 +37,13 @@ No se viene por el vino caliente: la Fira es, ante todo, el mercado donde las fa
 
 ## Otros mercados navideños
 
-- **La Fira de Nadal de la Sagrada Família** — en la plaza de la basílica desde 1962, más pequeña y familiar, con la fachada del Nacimiento de fondo. Suele abrir de finales de noviembre a la antevíspera de Navidad.
+- **La Fira de Nadal de la Sagrada Família** — en la plaza de la basílica desde 1962, más pequeña y familiar, con la fachada del Nacimiento de fondo. En 2026 abre del **21 de noviembre al 23 de diciembre**, de 10 a 21 h (22 h los sábados).
 - **La Fira de Reis de la Gran Via** — el mercado de juguetes y regalos de Reyes, una tradición que se remonta a 1877. Abre a mediados de diciembre y sigue hasta el **6 de enero**.
-- **El Port Vell** — en los últimos años, una feria navideña con atracciones y espectáculos se instala en el Moll de la Fusta. Consulta el programa 2026 en nuestra página [Eventos](/es/evenements/).
+- **La Fira de Nadal del Port** — la feria navideña vuelve al Moll de la Fusta (Port Vell) del **27 de noviembre de 2026 al 6 de enero de 2027**, de 11 h a 23 h, con 40 días de espectáculos. Programa en la [web oficial](https://www.nadalalportvell.com/).
 
 ## Las luces de Navidad
 
-En su año de Capital Europea de la Navidad, Barcelona ilumina unos **130 km de calles**, desde finales de noviembre hasta el **6 de enero**. Imprescindibles: el **Passeig de Gràcia**, la **Rambla de Catalunya**, el **Portal de l'Àngel** y las callejuelas del Born. Novedades 2026: un **poema luminoso** a lo largo del Passeig de Maragall y la vuelta de **trece galletas gigantes iluminadas** frente a los mercados de barrio.
+En su año de Capital Europea de la Navidad, Barcelona ilumina unos **130 km de calles**, desde finales de noviembre hasta el **6 de enero**. Imprescindibles: el **Passeig de Gràcia**, la **Rambla de Catalunya**, el **Portal de l'Àngel** y las callejuelas del Born. Novedades 2026: **luces de autor** en la Rambla Prim y el Passeig de Maragall, el **Paral·lel** iluminado en toda su longitud por primera vez y la vuelta de los **galets gigantes** de Ramon Bigas (la pasta navideña en forma de concha) a trece mercados de la ciudad y a la Plaça de Sant Miquel.
 
 **El plan**: sal a pie hacia las 18 h desde la Plaça de Catalunya, sube por el Passeig de Gràcia hasta la Diagonal y baja por la Rambla de Catalunya. Una hora de paseo, gratis, con toda la ciudad de fiesta.
 
