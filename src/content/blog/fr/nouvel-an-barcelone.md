@@ -2,34 +2,35 @@
 lang: fr
 key: nouvel-an
 title: "Nouvel An 2027 à Barcelone : où fêter le 31 décembre"
-summary: "Feu d'artifice à l'Anella Olímpica, douze grains de raisin, soirées, dîners et lendemain de fête : le guide pour passer le réveillon du 31 décembre 2026 à Barcelone."
-seoTitle: "Nouvel An 2027 à Barcelone : feu d'artifice, soirées, réveillon"
-seoDescription: "Où fêter le Nouvel An à Barcelone ? Le spectacle officiel déménage à l'Anella Olímpica, les 12 raisins, les soirées du 31, les dîners et le 1er janvier : notre guide."
-date: 2026-10-07
+summary: "Feu d'artifice et drones avenue de la Reina Maria Cristina, douze grains de raisin, soirées, dîners et lendemain de fête : le guide du réveillon du 31 décembre 2026 à Barcelone."
+seoTitle: "Nouvel An à Barcelone 2026 : feu d'artifice, lieu et horaires"
+seoDescription: "Réveillon 2026 à Barcelone : spectacle gratuit de 23 h 50 à 0 h 10 avenue de la Reina Maria Cristina, métro toute la nuit, 12 raisins, soirées et dîners. Notre guide."
+date: 2026-12-17
 author: La rédaction
 emoji: 🍇
 tags: ["Événements", "Fêtes", "Sortir"]
 ---
 
-À Barcelone, le Nouvel An se fête dehors, en grand, et avec une poignée de raisins à la main. Le soir du **jeudi 31 décembre 2026**, des dizaines de milliers de personnes se retrouvent pour le spectacle officiel des douze coups de minuit, puis la ville sort jusqu'au matin. Grosse nouveauté cette année : **le spectacle change de lieu**.
+À Barcelone, le Nouvel An se fête dehors, en grand, et avec une poignée de raisins à la main. Le soir du **jeudi 31 décembre 2026**, des dizaines de milliers de personnes se retrouvent pour le spectacle officiel des douze coups de minuit, puis la ville sort jusqu'au matin. Et finalement, le spectacle reste à sa place habituelle : **l'avenue de la Reina Maria Cristina**, au pied de Montjuïc.
 
 ## En bref
 
 | | |
 |---|---|
 | **Date** | Jeudi 31 décembre 2026, puis vendredi 1er janvier 2027 (férié) |
-| **Spectacle officiel** | À l'**Anella Olímpica** de Montjuïc (nouveau lieu), gratuit |
+| **Spectacle officiel** | Avenue de la Reina Maria Cristina (Plaça d'Espanya), de 23 h 50 à 0 h 10, gratuit |
 | **La tradition** | Douze grains de raisin, un à chaque coup de minuit |
-| **Transports** | Le métro roule traditionnellement toute la nuit du 31 |
+| **Transports** | Métro sans interruption du 31 jusqu'au 2 janvier à 2 h |
 | **À réserver tôt** | Dîner du réveillon et soirées payantes |
 
-## Le spectacle officiel déménage à l'Anella Olímpica
+## Le spectacle officiel : avenue de la Reina Maria Cristina
 
-Ces dernières années, la ville fêtait le passage à la nouvelle année sur l'**avenue de la Reina Maria Cristina**, entre la Plaça d'Espanya et la Font Màgica : plus de 100 000 personnes pour un show de feux d'artifice, de drones et de musique. Mais les grands travaux de transformation de la Fira de Montjuïc rendent l'avenue indisponible : pour le réveillon 2026, **les campanades se déplacent à l'Anella Olímpica**, le site des Jeux de 1992, en haut de la colline.
+Pas de déménagement finalement. La mairie avait envisagé de transférer la fête à l'Anella Olímpica à cause des travaux de la Fira de Montjuïc, mais elle a confirmé en décembre que le réveillon 2026 reste sur l'**avenue de la Reina Maria Cristina**, entre la Plaça d'Espanya et la Font Màgica.
 
-Le programme détaillé (horaires, format, accès) est publié par la mairie en décembre : nous le mettrons à jour sur notre page [Événements](/fr/evenements/). Ce qui ne change pas : le spectacle est **gratuit** et démarre quelques minutes avant minuit pour se terminer après le douzième coup.
-
-**Comment y aller** : l'Anella Olímpica est perchée sur Montjuïc. Prévoyez de la marge, des chaussures confortables, et privilégiez les accès annoncés par la mairie le jour J. Les bouteilles en verre sont en général interdites dans l'enceinte.
+- **Horaires** : spectacle de musique, **feux d'artifice, drones** et chorégraphies **de 23 h 50 à 0 h 10**, avec des images inspirées des sardanes et des castells.
+- **Gratuit**, sans réservation. La télé locale betevé le retransmet en direct à partir de 22 h 30.
+- **Comment y aller** : métro **L1 ou L3, station Espanya** (le métro roule toute la nuit). La mairie recommande d'éviter la voiture aux abords.
+- **Le conseil** : arrivez vers 23 h pour être bien placé face à Montjuïc, et gardez vos raisins à portée de main. Les bouteilles en verre sont en général interdites.
 
 ## Les douze raisins, la tradition qu'on n'oublie pas
 
@@ -67,9 +68,26 @@ Le **vendredi 1er janvier 2027** est férié : la plupart des commerces sont fer
 ## Nos conseils pratiques
 
 - **Réservez le dîner du 31 dès novembre**, et vos billets de club au plus tard mi-décembre.
-- **Le métro** fonctionne traditionnellement toute la nuit du 31 au 1er : c'est de loin le moyen le plus simple de rentrer. Les taxis sont introuvables après minuit.
+- **Le métro** roule sans interruption du 31 décembre jusqu'au samedi 2 janvier à 2 h du matin : c'est de loin le moyen le plus simple de rentrer. Les taxis sont introuvables après minuit.
 - **Attention aux pickpockets** dans la foule du spectacle : sac devant soi, téléphone en poche intérieure.
 - **Faites vos courses le 31 avant 20 h**, et pensez que le 1er janvier presque tout est fermé.
+
+## Questions fréquentes
+
+**Où voir le feu d'artifice du Nouvel An à Barcelone ?**
+Sur l'**avenue de la Reina Maria Cristina**, entre la Plaça d'Espanya et la Font Màgica (métro Espanya). Le spectacle est gratuit.
+
+**À quelle heure commence le spectacle ?**
+À **23 h 50**, et il se termine vers **0 h 10**, le 31 décembre 2026.
+
+**Le métro fonctionne-t-il la nuit du 31 ?**
+Oui, **toute la nuit**, sans interruption, jusqu'au samedi 2 janvier à 2 h du matin.
+
+**Le 1er janvier est-il férié ?**
+Oui. Le vendredi 1er janvier 2027, les supermarchés et la plupart des commerces sont fermés. Le 31, certains ferment plus tôt que d'habitude.
+
+**Pourquoi mange-t-on 12 raisins ?**
+C'est la tradition espagnole : un grain à chaque coup de minuit, pour douze mois de chance.
 
 ## Et après ?
 

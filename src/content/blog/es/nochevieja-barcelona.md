@@ -2,34 +2,35 @@
 lang: es
 key: nouvel-an
 title: "Nochevieja 2026 en Barcelona: dónde celebrar el fin de año"
-summary: "Fuegos artificiales en el Anillo Olímpico, las doce uvas, fiestas, cenas y el día después: la guía para vivir la Nochevieja del 31 de diciembre de 2026 en Barcelona."
-seoTitle: "Nochevieja 2026 en Barcelona: campanadas, fiestas y cenas"
-seoDescription: "¿Dónde celebrar la Nochevieja en Barcelona? Las campanadas se mudan al Anillo Olímpico, las 12 uvas, fiestas del 31, cenas y el 1 de enero: nuestra guía."
-date: 2026-10-07
+summary: "Fuegos y drones en la avenida de la Reina Maria Cristina, las doce uvas, fiestas, cenas y el día después: la guía para vivir la Nochevieja del 31 de diciembre de 2026 en Barcelona."
+seoTitle: "Nochevieja 2026 en Barcelona: campanadas, fuegos y fiestas"
+seoDescription: "Fin de año 2026 en Barcelona: espectáculo gratis de 23:50 a 00:10 en la avenida Reina Maria Cristina, metro toda la noche, 12 uvas, fiestas y cenas. Nuestra guía."
+date: 2026-12-17
 author: La redacción
 emoji: 🍇
 tags: ["Eventos", "Fiestas", "Salir"]
 ---
 
-En Barcelona, la Nochevieja se celebra en la calle, a lo grande y con un puñado de uvas en la mano. La noche del **jueves 31 de diciembre de 2026**, decenas de miles de personas se reúnen para el espectáculo oficial de las campanadas, y después la ciudad sale hasta el amanecer. Gran novedad este año: **el espectáculo cambia de lugar**.
+En Barcelona, la Nochevieja se celebra en la calle, a lo grande y con un puñado de uvas en la mano. La noche del **jueves 31 de diciembre de 2026**, decenas de miles de personas se reúnen para el espectáculo oficial de las campanadas, y después la ciudad sale hasta el amanecer. Y al final, el espectáculo se queda en su sitio de siempre: **la avenida de la Reina Maria Cristina**, a los pies de Montjuïc.
 
 ## En resumen
 
 | | |
 |---|---|
 | **Fecha** | Jueves 31 de diciembre de 2026 y viernes 1 de enero de 2027 (festivo) |
-| **Espectáculo oficial** | En el **Anillo Olímpico** de Montjuïc (nuevo lugar), gratis |
+| **Espectáculo oficial** | Avenida de la Reina Maria Cristina (Plaça d'Espanya), de 23:50 a 00:10, gratis |
 | **La tradición** | Doce uvas, una por campanada |
-| **Transporte** | El metro suele funcionar toda la noche del 31 |
+| **Transporte** | Metro sin interrupción desde el 31 hasta las 2:00 del 2 de enero |
 | **Reservar pronto** | Cena de Nochevieja y fiestas de pago |
 
-## Las campanadas se mudan al Anillo Olímpico
+## Las campanadas: avenida de la Reina Maria Cristina
 
-En los últimos años, la ciudad recibía el año nuevo en la **avenida de la Reina Maria Cristina**, entre la Plaça d'Espanya y la Font Màgica: más de 100.000 personas para un espectáculo de fuegos artificiales, drones y música. Pero las grandes obras de transformación de la Fira de Montjuïc dejan la avenida fuera de juego: para la Nochevieja de 2026, **las campanadas se trasladan al Anillo Olímpico**, el recinto de los Juegos de 1992, en lo alto de la montaña.
+Al final no hay mudanza. El Ayuntamiento había previsto llevar la fiesta al Anillo Olímpico por las obras de la Fira de Montjuïc, pero confirmó en diciembre que la Nochevieja de 2026 se queda en la **avenida de la Reina Maria Cristina**, entre la Plaça d'Espanya y la Font Màgica.
 
-El programa detallado (horarios, formato, accesos) lo publica el Ayuntamiento en diciembre: lo actualizaremos en nuestra página [Eventos](/es/evenements/). Lo que no cambia: el espectáculo es **gratuito** y empieza unos minutos antes de medianoche para terminar después de la última campanada.
-
-**Cómo llegar**: el Anillo Olímpico está en lo alto de Montjuïc. Ve con margen, con calzado cómodo, y usa los accesos que anuncie el Ayuntamiento ese día. Las botellas de vidrio suelen estar prohibidas en el recinto.
+- **Horario**: espectáculo de música, **fuegos artificiales, drones** y coreografías **de 23:50 a 00:10**, con imágenes inspiradas en sardanas y castells.
+- **Gratis**, sin reserva. betevé lo retransmite en directo desde las 22:30.
+- **Cómo llegar**: metro **L1 o L3, estación Espanya** (el metro funciona toda la noche). El Ayuntamiento recomienda evitar el coche por la zona.
+- **El consejo**: llega hacia las 23:00 para coger buen sitio frente a Montjuïc, y ten las uvas a mano. Las botellas de vidrio suelen estar prohibidas.
 
 ## Las doce uvas, la tradición que nunca falla
 
@@ -67,9 +68,26 @@ El **viernes 1 de enero de 2027** es festivo: casi todas las tiendas cierran y l
 ## Nuestros consejos prácticos
 
 - **Reserva la cena del 31 desde noviembre**, y las entradas de discoteca como tarde a mediados de diciembre.
-- **El metro** suele funcionar toda la noche del 31 al 1: es, con diferencia, la forma más fácil de volver. Después de medianoche no hay taxis.
+- **El metro** funciona sin interrupción desde el 31 de diciembre hasta las 2:00 del sábado 2 de enero: es, con diferencia, la forma más fácil de volver. Después de medianoche no hay taxis.
 - **Cuidado con los carteristas** entre la multitud del espectáculo: bolso delante y móvil en un bolsillo interior.
 - **Haz la compra el 31 antes de las 20 h**, y recuerda que el 1 de enero casi todo está cerrado.
+
+## Preguntas frecuentes
+
+**¿Dónde son las campanadas de Barcelona en 2026?**
+En la **avenida de la Reina Maria Cristina**, entre la Plaça d'Espanya y la Font Màgica (metro Espanya). El espectáculo es gratuito.
+
+**¿A qué hora empiezan los fuegos de fin de año?**
+A las **23:50**, y terminan hacia las **00:10**, la noche del 31 de diciembre de 2026.
+
+**¿Funciona el metro en Nochevieja?**
+Sí, **toda la noche** y sin interrupción, hasta las 2:00 del sábado 2 de enero.
+
+**¿El 1 de enero es festivo?**
+Sí. El viernes 1 de enero de 2027 los supermercados y casi todas las tiendas cierran. El 31, algunos cierran antes de lo habitual.
+
+**¿Dónde cenar en Nochevieja en Barcelona?**
+Casi todos los restaurantes ofrecen un menú cerrado del 31, a menudo con uvas y cotillón. Reserva cuanto antes: a mediados de diciembre quedan pocas mesas.
 
 ## ¿Y después?
 

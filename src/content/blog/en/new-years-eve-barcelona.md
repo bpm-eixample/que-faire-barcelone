@@ -2,34 +2,35 @@
 lang: en
 key: nouvel-an
 title: "New Year's Eve 2026 in Barcelona: where to celebrate"
-summary: "Fireworks at the Olympic Ring, twelve grapes at midnight, parties, dinners and the morning after: how to spend New Year's Eve, 31 December 2026, in Barcelona."
-seoTitle: "New Year's Eve 2026 in Barcelona: fireworks, parties, dinner"
-seoDescription: "Where to celebrate New Year's Eve in Barcelona: the official show moves to the Olympic Ring, the 12 grapes, 31 December parties, dinners and New Year's Day."
-date: 2026-10-07
+summary: "Fireworks and drones on Avinguda de la Reina Maria Cristina, the twelve grapes, parties, dinners and the day after: your guide to New Year's Eve, 31 December 2026, in Barcelona."
+seoTitle: "Barcelona New Year's Eve 2026: fireworks, where to go, metro"
+seoDescription: "New Year's Eve 2026 in Barcelona: free show from 11:50 pm to 12:10 am on Avinguda de la Reina Maria Cristina, metro all night, 12 grapes, parties and dinners."
+date: 2026-12-17
 author: The editors
 emoji: 🍇
 tags: ["Events", "Festivals", "Nightlife"]
 ---
 
-In Barcelona, New Year's Eve is celebrated outdoors, in style, and with a handful of grapes. On the night of **Thursday 31 December 2026**, tens of thousands of people gather for the official midnight show, then the city parties until morning. The big news this year: **the show is moving**.
+In Barcelona, New Year's Eve is celebrated outdoors, in style, and with a handful of grapes. On the night of **Thursday 31 December 2026**, tens of thousands of people gather for the official midnight show, then the city parties until morning. And in the end, the show stays in its usual spot: **Avinguda de la Reina Maria Cristina**, at the foot of Montjuïc.
 
 ## At a glance
 
 | | |
 |---|---|
 | **Date** | Thursday 31 December 2026, then Friday 1 January 2027 (public holiday) |
-| **Official show** | At Montjuïc's **Olympic Ring** (new venue), free |
+| **Official show** | Avinguda de la Reina Maria Cristina (Plaça d'Espanya), 11:50 pm to 12:10 am, free |
 | **The tradition** | Twelve grapes, one on each stroke of midnight |
-| **Transport** | The metro traditionally runs all night on the 31st |
+| **Transport** | Metro non-stop from the 31st until 2 am on 2 January |
 | **Book early** | New Year's Eve dinner and ticketed parties |
 
-## The official show moves to the Olympic Ring
+## The official show: Avinguda de la Reina Maria Cristina
 
-In recent years, the city welcomed the new year on **Avinguda de la Reina Maria Cristina**, between Plaça d'Espanya and the Magic Fountain: over 100,000 people for a show of fireworks, drones and music. But the major redevelopment of the Montjuïc trade-fair grounds puts the avenue out of action: for New Year's Eve 2026, **the midnight celebration moves to the Anella Olímpica (Olympic Ring)**, the 1992 Games site at the top of the hill.
+No move after all. The city had planned to shift the celebration to the Olympic Ring because of the Montjuïc trade-fair works, but confirmed in December that New Year's Eve 2026 stays on **Avinguda de la Reina Maria Cristina**, between Plaça d'Espanya and the Magic Fountain.
 
-The detailed programme (times, format, access) is published by the city in December — we'll update it on our [Events](/en/evenements/) page. What doesn't change: the show is **free** and starts a few minutes before midnight, ending after the twelfth stroke.
-
-**Getting there**: the Olympic Ring sits high on Montjuïc. Allow plenty of time, wear comfortable shoes, and use the access routes the city announces on the day. Glass bottles are usually banned from the venue.
+- **Times**: a show of music, **fireworks, drones** and choreography **from 11:50 pm to 12:10 am**, with images inspired by sardanes and castells.
+- **Free**, no booking. Local TV channel betevé broadcasts it live from 10:30 pm.
+- **Getting there**: metro **L1 or L3 to Espanya** (the metro runs all night). The city advises against driving in the area.
+- **Our tip**: arrive around 11 pm for a good spot facing Montjuïc, and keep your grapes handy. Glass bottles are usually banned.
 
 ## The twelve grapes, a tradition you won't forget
 
@@ -67,9 +68,26 @@ Not a fan of crowds? The Bunkers del Carmel or Barceloneta beach give you a dist
 ## Practical tips
 
 - **Book dinner for the 31st in November**, and club tickets by mid-December at the latest.
-- **The metro** traditionally runs all night from the 31st to the 1st: by far the easiest way home. Taxis are impossible to find after midnight.
+- **The metro** runs non-stop from 31 December until 2 am on Saturday 2 January: by far the easiest way home. Taxis are impossible to find after midnight.
 - **Watch out for pickpockets** in the crowd at the show: bag in front, phone in an inside pocket.
 - **Do your shopping on the 31st before 8 pm**, and remember almost everything is closed on 1 January.
+
+## Frequently asked questions
+
+**Where can I see the New Year's fireworks in Barcelona?**
+On **Avinguda de la Reina Maria Cristina**, between Plaça d'Espanya and the Magic Fountain (metro Espanya). The show is free.
+
+**What time do the fireworks start?**
+At **11:50 pm**, ending around **12:10 am**, on 31 December 2026.
+
+**Does the metro run on New Year's Eve?**
+Yes, **all night** without a break, until 2 am on Saturday 2 January.
+
+**Is 1 January a public holiday?**
+Yes. On Friday 1 January 2027, supermarkets and most shops are closed. On the 31st, some close earlier than usual.
+
+**Why do people eat 12 grapes?**
+It's the Spanish tradition: one grape on each stroke of midnight, for twelve lucky months.
 
 ## And after that?
 
