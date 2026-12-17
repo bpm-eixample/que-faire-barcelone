@@ -1,11 +1,11 @@
 ---
 lang: es
 key: noel
-title: "Navidad 2026 en Barcelona: Fira de Santa Llúcia, luces y tradiciones"
+title: "Mercados de Navidad en Barcelona 2026: Santa Llúcia, luces y tradiciones"
 summary: "Mercados de Navidad, iluminación, caganer y tió, comidas de fiesta y fechas clave: la guía para vivir la Navidad 2026 en Barcelona, Capital Europea de la Navidad."
-seoTitle: "Navidad 2026 en Barcelona: mercados, Santa Llúcia y luces"
-seoDescription: "¿Qué hacer en Barcelona en Navidad 2026? Fira de Santa Llúcia, feria de la Sagrada Família, luces, caganer, tió, festivos y Reyes: nuestra guía completa."
-date: 2026-11-05
+seoTitle: "Mercados de Navidad Barcelona 2026: fechas, horarios y luces"
+seoDescription: "Los 4 mercados de Navidad de Barcelona 2026 con fechas, horarios y metro: Santa Llúcia hasta el 23 de diciembre, Port y Fira de Reis hasta el 6 de enero. Y las luces."
+date: 2026-12-17
 author: La redacción
 emoji: 🎄
 tags: ["Eventos", "Fiestas", "Tradición"]
@@ -24,6 +24,17 @@ Sin nieve y casi nunca por debajo de 10 °C, pero con toda la ciudad iluminada: 
 | **La gran noche de los niños** | Martes 5 de enero de 2027: la Cabalgata de Reyes |
 | **Presupuesto** | Casi todo es gratis: mercados, luces, belenes |
 
+## Los mercados de Navidad 2026 de un vistazo
+
+| Mercado | Dónde (metro) | Fechas | Horario |
+|---|---|---|---|
+| **Fira de Santa Llúcia** | Avinguda de la Catedral (L4 Jaume I) | 27 nov. → 23 dic. | 10 – 21 h |
+| **Fira de la Sagrada Família** | Plaça de la Sagrada Família (L2/L5 Sagrada Família) | 21 nov. → 23 dic. | 10 – 21 h (22 h los sábados) |
+| **Fira de Nadal del Port** | Moll de la Fusta (L3 Drassanes) | 27 nov. → 6 ene. | 11 – 23 h |
+| **Fira de Reis de la Gran Via** | Gran Via, entre Rocafort y Muntaner (L1 Rocafort, Urgell) | 16 dic. → 6 ene. | 10 – 21 h (22 h los sábados) |
+
+**¿Vienes después del 23 de diciembre?** Santa Llúcia y la Sagrada Família ya han cerrado, pero el **mercado del Port** y la **Fira de Reis** siguen abiertos hasta el 6 de enero, igual que las luces.
+
 ## La Fira de Santa Llúcia, el mercado de Navidad histórico
 
 Es el mercado navideño más antiguo de Cataluña: existe desde **1786**. Cada año, cientos de puestos se alinean en la **Avinguda de la Catedral**, a los pies de la catedral gótica, desde el **27 de noviembre** hasta el **23 de diciembre**. La entrada es libre.
@@ -38,7 +49,7 @@ No se viene por el vino caliente: la Fira es, ante todo, el mercado donde las fa
 ## Otros mercados navideños
 
 - **La Fira de Nadal de la Sagrada Família** — en la plaza de la basílica desde 1962, más pequeña y familiar, con la fachada del Nacimiento de fondo. En 2026 abre del **21 de noviembre al 23 de diciembre**, de 10 a 21 h (22 h los sábados).
-- **La Fira de Reis de la Gran Via** — el mercado de juguetes y regalos de Reyes, una tradición que se remonta a 1877. Abre a mediados de diciembre y sigue hasta el **6 de enero**.
+- **La Fira de Reis de la Gran Via** — el mercado de juguetes y regalos de Reyes, una tradición que se remonta a 1877. En 2026 se instala en la Gran Via entre Rocafort y Muntaner, del **16 de diciembre al 6 de enero**, de 10 a 21 h (22 h los sábados y vísperas de festivo, hasta la 1 h la noche del 5 de enero).
 - **La Fira de Nadal del Port** — la feria navideña vuelve al Moll de la Fusta (Port Vell) del **27 de noviembre de 2026 al 6 de enero de 2027**, de 11 h a 23 h, con 40 días de espectáculos. Programa en la [web oficial](https://www.nadalalportvell.com/).
 
 ## Las luces de Navidad
@@ -61,6 +72,23 @@ En su año de Capital Europea de la Navidad, Barcelona ilumina unos **130 km de 
 - **Reserva tus comidas de fiesta desde noviembre.** Para cenar el 24 o el 31, las buenas mesas vuelan. Nuestra selección de direcciones probadas está en la página [Dónde comer](/es/ou-manger/).
 - **Lleva chaqueta.** De día hace suave (14-15 °C), pero las noches son frescas y húmedas.
 - **El 8 de diciembre también es festivo** (Inmaculada Concepción, martes en 2026).
+
+## Preguntas frecuentes
+
+**¿Cuándo es el mercado de Navidad de Barcelona en 2026?**
+El gran mercado histórico, la **Fira de Santa Llúcia**, abre del **27 de noviembre al 23 de diciembre de 2026**, de 10 a 21 h, frente a la catedral. El mercado del Port y la Fira de Reis siguen hasta el **6 de enero de 2027**.
+
+**¿Cuál es el mercado de Navidad más bonito de Barcelona?**
+Por ambiente y artesanía, la **Fira de Santa Llúcia**, frente a la catedral gótica. Con niños, el **mercado del Port** (atracciones y espectáculos) o el de la **Sagrada Família**, más tranquilo.
+
+**¿Hasta cuándo están las luces de Navidad?**
+Hasta el **6 de enero de 2027**, día de Reyes. Se encienden cada día al anochecer.
+
+**¿Qué tiempo hace en Barcelona en Navidad?**
+Suave para diciembre: normalmente entre **8 y 15 °C**, a menudo con sol. Lleva una chaqueta de abrigo para la noche.
+
+**¿Hay que pagar para entrar en los mercados?**
+No, la entrada a todos los mercados de Navidad es **gratuita**.
 
 ## ¿Y después de Navidad?
 

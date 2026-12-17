@@ -1,11 +1,11 @@
 ---
 lang: en
 key: noel
-title: "Christmas 2026 in Barcelona: Santa Llúcia fair, lights and traditions"
+title: "Barcelona Christmas Markets 2026: Santa Llúcia fair, lights and traditions"
 summary: "Christmas markets, street lights, the caganer and the tió, festive food and key dates: how to spend Christmas 2026 in Barcelona, this year's European Capital of Christmas."
-seoTitle: "Christmas 2026 in Barcelona: markets, Santa Llúcia fair, lights"
-seoDescription: "What to do in Barcelona at Christmas 2026: the Santa Llúcia fair, Sagrada Família market, Christmas lights, caganer, tió, public holidays and the Three Kings parade."
-date: 2026-11-05
+seoTitle: "Barcelona Christmas Markets 2026: dates, opening hours, lights"
+seoDescription: "Barcelona's 4 Christmas markets in 2026 with dates, opening hours and metro stops: Santa Llúcia until 23 December, the Port and Fira de Reis until 6 January. Plus the lights."
+date: 2026-12-17
 author: The editors
 emoji: 🎄
 tags: ["Events", "Festivals", "Tradition"]
@@ -24,6 +24,17 @@ No snow and rarely colder than 10 °C, but a whole city lit up: Christmas in Bar
 | **The kids' big night** | Tuesday 5 January 2027: the Three Kings parade |
 | **Budget** | Almost everything is free: markets, lights, nativity scenes |
 
+## Barcelona's 2026 Christmas markets at a glance
+
+| Market | Where (metro) | Dates | Hours |
+|---|---|---|---|
+| **Fira de Santa Llúcia** | Avinguda de la Catedral (L4 Jaume I) | 27 Nov → 23 Dec | 10:00-21:00 |
+| **Sagrada Família fair** | Plaça de la Sagrada Família (L2/L5 Sagrada Família) | 21 Nov → 23 Dec | 10:00-21:00 (22:00 Sat) |
+| **Port Christmas fair** | Moll de la Fusta (L3 Drassanes) | 27 Nov → 6 Jan | 11:00-23:00 |
+| **Fira de Reis on Gran Via** | Gran Via, between Rocafort and Muntaner (L1 Rocafort, Urgell) | 16 Dec → 6 Jan | 10:00-21:00 (22:00 Sat) |
+
+**Visiting after 23 December?** Santa Llúcia and the Sagrada Família fair have closed, but the **Port market** and the **Fira de Reis** stay open until 6 January, and so do the lights.
+
 ## The Fira de Santa Llúcia, the historic Christmas market
 
 It's the oldest Christmas market in Catalonia, running since **1786**. Every year, hundreds of stalls line **Avinguda de la Catedral**, at the foot of the Gothic cathedral, from **27 November** until **23 December**. Entry is free.
@@ -38,7 +49,7 @@ Don't come for mulled wine: the Fira is first and foremost where Catalan familie
 ## Other Christmas markets
 
 - **The Fira de Nadal de la Sagrada Família** — on the basilica square since 1962, smaller and more family-oriented, with the Nativity façade as a backdrop. In 2026 it runs from **21 November to 23 December**, 10:00-21:00 (22:00 on Saturdays).
-- **The Fira de Reis on Gran Via** — the toy and gift market for the Three Kings, a tradition dating back to 1877. It opens in mid-December and stays until **6 January**.
+- **The Fira de Reis on Gran Via** — the toy and gift market for the Three Kings, a tradition dating back to 1877. In 2026 it sets up on Gran Via between Rocafort and Muntaner, from **16 December to 6 January**, 10:00-21:00 (22:00 on Saturdays and holiday eves, until 1 am on the night of 5 January).
 - **The Port Christmas fair** — the Christmas funfair returns to Moll de la Fusta (Port Vell) from **27 November 2026 to 6 January 2027**, 11 am to 11 pm, with 40 days of shows. Programme on the [official site](https://www.nadalalportvell.com/).
 
 ## The Christmas lights
@@ -61,6 +72,23 @@ For its year as European Capital of Christmas, Barcelona lights up around **130 
 - **Book festive meals from November.** For dinner on the 24th or the 31st, good tables go fast. Our tried-and-tested picks are on the [Where to eat](/en/ou-manger/) page.
 - **Bring a jacket.** Days are mild (14–15 °C), but evenings are cool and damp.
 - **8 December is also a public holiday** (Immaculate Conception, a Tuesday in 2026).
+
+## Frequently asked questions
+
+**When is the Barcelona Christmas market in 2026?**
+The big historic market, the **Fira de Santa Llúcia**, runs from **27 November to 23 December 2026**, 10:00-21:00, outside the cathedral. The Port market and the Fira de Reis carry on until **6 January 2027**.
+
+**Which is the best Christmas market in Barcelona?**
+For atmosphere and crafts, the **Fira de Santa Llúcia** in front of the Gothic cathedral. With kids, the **Port market** (rides and shows) or the quieter **Sagrada Família** fair.
+
+**How long are the Christmas lights on?**
+Until **6 January 2027**, Three Kings' Day. They switch on every evening at dusk.
+
+**What's the weather like in Barcelona at Christmas?**
+Mild for December: usually **8-15 °C**, often sunny. Bring a warm jacket for the evenings.
+
+**Do the markets charge entry?**
+No, all the Christmas markets are **free** to enter.
 
 ## What about after Christmas?
 
